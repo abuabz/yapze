@@ -49,7 +49,7 @@ export function ItHelpCta({ className = "" }: ItHelpCtaProps) {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#090912] hover:bg-black px-7 py-3.5 text-sm sm:text-base font-bold text-[#8066f7] hover:text-[#22d3ee] shadow-xl transition-all duration-300 hover:scale-105 active:scale-95 text-center cursor-pointer border border-white/10"
+              className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#090912] hover:bg-black px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-xl transition-all duration-300 hover:scale-105 active:scale-95 text-center cursor-pointer border border-white/10"
             >
               <MessageCircle className="h-5 w-5 fill-current" />
               <span>Chat on WhatsApp</span>
